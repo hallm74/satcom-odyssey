@@ -16,7 +16,7 @@ export const nav = [
 		slug: '/company/about',
 	},
 	{
-		title: 'Customer Reviews',
+		title: 'Reviews',
 		slug: '/customer-reviews/',
 	},
 	{
